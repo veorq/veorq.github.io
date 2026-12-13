@@ -37,13 +37,9 @@
 <main>
 <section>
 <div class="intro">
-<p><strong>Cryptographer and author, with two decades in information security.</strong></p>
-<p>I lead cryptography at <a
-href="https://cloudflare.com">Cloudflare</a>.</p>
-<p>Previously, I did security operations, strategy and governance, as well as security research and audits.</p>
-<p>I write technical books and fiction, and maintain <a href="https://www.bfswa.blog">bfSwA.blog</a>.</p>
-<p>I also curate <a
-href="https://github.com/veorq/awesome-post-quantum">awesome-post-quantum</a> (<a href="https://pqc.cool">pqc.cool</a>).</p>
+<p><strong>I lead cryptography at <a href="https://cloudflare.com">Cloudflare</a>. Two decades in information security.</strong></p>
+<p>I co-designed <a href="https://github.com/BLAKE3-team/BLAKE3">BLAKE3</a> and <a href="https://github.com/veorq/SipHash">SipHash</a>, and wrote <a href="https://nostarch.com/serious-cryptography-2nd-edition">Serious Cryptography</a>.</p>
+<p>I maintain <a href="https://www.bfswa.blog">bfswa.blog</a> and <a href="https://pqc.cool">pqc.cool</a>.</p>
 </div>
 <!-- Books section -->
 <h3>Technical Books</h3>
@@ -77,10 +73,10 @@ href="https://github.com/veorq/awesome-post-quantum">awesome-post-quantum</a> (<
 </div>
 <h3>Cryptography Designs</h3>
 <ul>
-<li>Hash functions <a href="https://en.wikipedia.org/wiki/BLAKE_(hash_function)">BLAKE</a>, <a href="https://blake2.net">BLAKE2</a> (RFC <a href="https://datatracker.ietf.org/doc/rfc7693/">7693</a>), <a href="https://github.com/BLAKE3-team/BLAKE3">BLAKE3</a></li>
+<li>Hash functions <a href="blake/">BLAKE</a> (<a href="https://www.nist.gov/news-events/news/2011/01/and-then-there-were-five-finalists-advance-nists-sha-3-cryptography">NIST SHA-3 competition finalist</a>), <a href="https://blake2.net">BLAKE2</a> (RFC <a href="https://datatracker.ietf.org/doc/rfc7693/">7693</a>), <a href="https://github.com/BLAKE3-team/BLAKE3">BLAKE3</a></li>
 <li>Pseudorandom function <a
-href="https://en.wikipedia.org/wiki/SipHash">SipHash</a> (used in Linux, Rust, WireGuard, Bitcoin, etc.)</li>
-<li>Post-quantum signatures <a href="https://github.com/gravity-postquantum/prune-horst">PRUNE-HORST</a>, <a href="https://github.com/gravity-postquantum/gravity-sphincs">Gravity-SPHINCS</a>, <a href="https://sphincs.org/">SPHINCS+</a> (FIPS 205, <a href="https://csrc.nist.gov/pubs/fips/205/ipd">SLH-DSA</a>)</li>
+href="https://github.com/veorq/SipHash">SipHash</a> (<a href="https://en.wikipedia.org/wiki/SipHash#Usage">used in</a> Linux, Rust, WireGuard, Bitcoin, etc.)</li>
+<li>Post-quantum signatures <a href="https://github.com/gravity-postquantum/prune-horst">PRUNE-HORST</a>, <a href="https://github.com/gravity-postquantum/gravity-sphincs">Gravity-SPHINCS</a>, <a href="https://sphincs.org/">SPHINCS+</a> (FIPS 205, <a href="https://csrc.nist.gov/pubs/fips/205/final">SLH-DSA</a>)</li>
 <li><a href="https://www.password-hashing.net/">Password Hashing
 Competition</a> (winner <a
 href="https://github.com/P-H-C/phc-winner-argon2">Argon2</a>, RFC <a href="https://datatracker.ietf.org/doc/rfc9106/">9106</a>)</li>
@@ -105,36 +101,16 @@ href="https://github.com/P-H-C/phc-winner-argon2">Argon2</a>, RFC <a href="https
 <div><a class="book-primary-link" href="http://petitpingou.in">Children's book, 2021</a></div>
 </div>
 </div>
-<h3>Side Experiments</h3>
+<h3>Random</h3>
 <ul>
-<li><a href="plaintext/">Plaintext</a>, a simple text editor</li>
-<li><a href="b3viz/">BLAKE3 visualizer</a>, with sound</li>
+<li><a href="b3viz/">BLAKE3 diffusion visualizer</a>, with sound</li>
 <li><a href="murphy.html">Murphy's laws of cryptography</a></li>
 <li><a href="hoax/">Research satires</a></li>
+<li><a href="plaintext/">Plaintext</a>, a text editor</li>
 </ul>
 </section>
 </main>
 <!-- Footer -->
 </div>
-<script>
-  const themes = ['baltic', 'night', 'parchment', 'terminal', 'blu', 'noir', 'fox', 'aurora', 'midnight', 'white', 'black'];
-
-  function applyTheme(index) {
-    document.body.className = themes[index];
-    localStorage.setItem('themeIndex', index);
-  }
-
-  document.addEventListener('DOMContentLoaded', function () {
-    const saved = localStorage.getItem('themeIndex');
-    let current = saved === null ? themes.indexOf('blu') : Number.parseInt(saved, 10);
-    if (!Number.isInteger(current) || current < 0 || current >= themes.length) current = 0;
-    applyTheme(current);
-
-    document.querySelector('.theme-toggle').addEventListener('click', () => {
-      current = (current + 1) % themes.length;
-      applyTheme(current);
-    });
-  });
-</script>
 </body>
 </html>

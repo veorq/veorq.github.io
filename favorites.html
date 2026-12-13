@@ -37,17 +37,16 @@
         <!-- Main content section -->
         <section>
             <h3>Literature</h3>
-              <p>Selected <a href="incipits.html">incipits</a>.</p>
+            <p>Selected <a href="incipits.html">incipits</a>.</p>
 
-              <p>Writers and books I like:</p>
-
-              <div class="link-grid">
-                <a href="https://fr.wikisource.org/wiki/Auteur:L%C3%A9on_Bloy">Bloy</a>
-                <a href="https://archive.org/details/hagakure/mode/2up">Hagakure</a>
-                <a href="http://bfswa.substack.com/t/mccarthy">Cormac McCarthy</a>
-                <a href="gd/escolios_escogidos.pdf">Nicolás Gómez Dávila</a>
-                <a href="wallace.html">David Foster Wallace</a>
-              </div>
+            <p>Writers and books I like:</p>
+            <ul class="literature-list">
+                <li><a href="https://fr.wikisource.org/wiki/Auteur:L%C3%A9on_Bloy">Bloy</a></li>
+                <li><a href="https://archive.org/details/hagakure/mode/2up">Hagakure</a></li>
+                <li><a href="http://bfswa.substack.com/t/mccarthy">Cormac McCarthy</a></li>
+                <li><a href="gd/escolios_escogidos.pdf">Nicolás Gómez Dávila</a></li>
+                <li><a href="wallace.html">David Foster Wallace</a></li>
+            </ul>
 
             <p>I built a <a href="cmcc/">character index</a> for McCarthy's novels.</p>
 
@@ -233,23 +232,3 @@
     </div>
 </body>
 </html>
-<script>
-  const themes = ['baltic', 'night', 'parchment', 'terminal', 'blu', 'noir', 'fox', 'aurora', 'midnight', 'white', 'black'];
-
-  function applyTheme(index) {
-    document.body.className = themes[index];
-    localStorage.setItem('themeIndex', index);
-  }
-
-  document.addEventListener('DOMContentLoaded', function () {
-    const saved = localStorage.getItem('themeIndex');
-    let current = saved === null ? themes.indexOf('blu') : Number.parseInt(saved, 10);
-    if (!Number.isInteger(current) || current < 0 || current >= themes.length) current = 0;
-    applyTheme(current);
-
-    document.querySelector('.theme-toggle').addEventListener('click', () => {
-      current = (current + 1) % themes.length;
-      applyTheme(current);
-    });
-  });
-</script>

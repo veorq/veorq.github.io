@@ -1,6 +1,25 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const themes = {baltic:'Baltic',night:'Night',parchment:'Parchment',terminal:'Terminal',blu:'Blue',noir:'Noir',fox:'Fox',aurora:'Aurora',midnight:'Midnight',white:'White',black:'Black'};
+  // Keep the stored indices stable for visitors with a saved theme.
+  const themes = {
+    baltic: {label: 'Baltic', index: 0},
+    night: {label: 'Night', index: 1},
+    parchment: {label: 'Parchment', index: 2},
+    terminal: {label: 'Terminal', index: 3},
+    blu: {label: 'Blue', index: 4},
+    noir: {label: 'Noir', index: 5},
+    fox: {label: 'Fox', index: 6},
+    white: {label: 'White', index: 9},
+    black: {label: 'Black', index: 10}
+  };
   const themeKeys = Object.keys(themes);
+  let initialTheme = 'blu';
+  try {
+    const savedIndex = Number.parseInt(localStorage.getItem('themeIndex'), 10);
+    initialTheme = themeKeys.find(key => themes[key].index === savedIndex) ?? initialTheme;
+  } catch {
+    // Storage can be disabled in the browser.
+  }
+  document.body.classList.add(initialTheme);
   requestAnimationFrame(() => document.body.classList.add('site-ready'));
 
   const progress = document.body.appendChild(document.createElement('div'));
@@ -20,7 +39,7 @@ document.addEventListener('DOMContentLoaded', () => {
   let toastTimer;
   const themeButton = document.querySelector('.theme-toggle');
   const announceTheme = key => {
-    toast.textContent = themes[key];
+    toast.textContent = themes[key].label;
     toast.classList.add('visible');
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => toast.classList.remove('visible'), 900);
@@ -28,13 +47,17 @@ document.addEventListener('DOMContentLoaded', () => {
   const setTheme = key => {
     document.body.classList.remove(...themeKeys);
     document.body.classList.add(key);
-    localStorage.setItem('themeIndex', themeKeys.indexOf(key));
+    try {
+      localStorage.setItem('themeIndex', themes[key].index);
+    } catch {
+      // The selection still applies to this page when storage is unavailable.
+    }
     announceTheme(key);
   };
 
   const themeDialog = document.body.appendChild(document.createElement('dialog'));
   themeDialog.className = 'theme-picker';
-  themeDialog.innerHTML = `<div class="theme-picker-box"><h2>Choose a theme</h2><div class="theme-options">${themeKeys.map(key => `<button type="button" data-theme="${key}"><span class="theme-swatch ${key}"></span>${themes[key]}</button>`).join('')}</div><button class="theme-close" type="button">Close</button></div>`;
+  themeDialog.innerHTML = `<div class="theme-picker-box"><h2>Choose a theme</h2><div class="theme-options">${themeKeys.map(key => `<button type="button" data-theme="${key}"><span class="theme-swatch ${key}"></span>${themes[key].label}</button>`).join('')}</div><button class="theme-close" type="button">Close</button></div>`;
   themeDialog.querySelector('.theme-close').addEventListener('click', () => themeDialog.close());
   themeDialog.addEventListener('click', event => { if (event.target === themeDialog) themeDialog.close(); });
   const updateThemeSelection = () => {
@@ -48,14 +71,13 @@ document.addEventListener('DOMContentLoaded', () => {
     themeDialog.close();
   }));
 
-  themeButton?.addEventListener('click', event => {
-    event.stopImmediatePropagation();
+  themeButton?.addEventListener('click', () => {
     themeButton.classList.remove('spin');
     void themeButton.offsetWidth;
     themeButton.classList.add('spin');
     updateThemeSelection();
     themeDialog.showModal();
-  }, true);
+  });
 
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.querySelectorAll('.book').forEach(book => {

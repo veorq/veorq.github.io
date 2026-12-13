@@ -148,14 +148,5 @@
             </section>
         </main>
     </div>
-    <script>
-        (() => {
-            const themes = ['baltic', 'night', 'parchment', 'terminal', 'blu', 'noir', 'fox', 'aurora', 'midnight', 'white', 'black'];
-            const saved = localStorage.getItem('themeIndex');
-            let current = saved === null ? themes.indexOf('blu') : Number.parseInt(saved, 10);
-            if (!Number.isInteger(current) || current < 0 || current >= themes.length) current = 0;
-            document.body.classList.add(themes[current]);
-        })();
-    </script>
 </body>
 </html>
