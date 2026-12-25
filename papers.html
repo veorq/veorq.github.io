@@ -11,19 +11,16 @@
     <meta property="og:title" content="Research - Jean-Philippe Aumasson">
     <meta property="og:description" content="Research papers and cryptography projects by Jean-Philippe Aumasson.">
     <meta property="og:url" content="https://www.aumasson.jp/papers.html">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Splash&amp;family=Cormorant+Garamond:wght@500;600&amp;family=IBM+Plex+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
-    <link href="style2.css" rel="stylesheet">
-    <script src="site.js" defer></script>
+    <script src="site.js"></script>
+<link href="style2.css" rel="stylesheet">
 </head>
 <body>
     <div id="content">
         <!-- Header -->
         <header>
                 <h1>Research</h1>
-        </header>
-        <button class="theme-toggle" type="button" aria-label="Choose color theme" title="Choose color theme">✦</button>
+        <button class="theme-toggle" type="button" hidden></button>
+</header>
 
         <!-- Navigation bar -->
         <nav>
@@ -36,17 +33,12 @@
 
         <!-- Main content section -->
         <section>
-            <p>Research papers and projects.</p>
             <ul class="archive-list">
+                <li class="year-divider"><h2>2026</h2></li>
                 <li>
                     <a href="https://phrack.org/">Owning the Truth: undecidability, unsound kernels, and the forging of proof</a><br>
                     Jonathan Brossard, JPA<br>
                     <i>Phrack 73</i>
-                </li>
-                <li>
-                    <a href="data/papers/deimos.pdf">The Deimos AEAD is insecure</a><br>
-                    JPA<br>
-                    <i>LLM-assisted cryptanalysis experiment.</i>
                 </li>
                 <li>
                     <a href="https://eprint.iacr.org/2026/1818.pdf">Blood MERIDIAN: a blockcipher that is not a blockcipher</a><br>
@@ -55,11 +47,18 @@
                     <i>Cryptology ePrint archive, report 2026/1818</i>
                 </li>
                 <li>
+                    <a href="data/papers/deimos.pdf">The Deimos AEAD is insecure</a><br>
+                    JPA<br>
+                    <i>LLM-assisted cryptanalysis experiment.</i>
+                </li>
+                <li class="year-divider"><h2>2023</h2></li>
+                <li>
                     <a href="https://eprint.iacr.org/2023/522.pdf">SAFE: Sponge API for field elements</a><br>
                     JPA, Dmitry Khovratovich, Bart Mennink, Porçu Quine<br>
                     <i>Cryptology ePrint archive, report 2023/522</i><br>
                     See also the <a href="https://hackmd.io/bHgsH6mMStCVibM_wYvb2w?view">original post</a>.
                 </li>
+                <li class="year-divider"><h2>2021</h2></li>
                 <li>
                     <a href="data/papers/eth2sec.pdf">Security review of Ethereum beacon clients</a><br>
                     JPA, Denis Kolegov, Evangelia Stathopoulou
@@ -69,6 +68,7 @@
                     JPA, Quan Thoi Minh Nguyen, Antonio Sanso<br>
                     <i>Ethresearch</i>
                 </li>
+                <li class="year-divider"><h2>2020</h2></li>
                 <li>
                     <a href="https://eprint.iacr.org/2020/1390.pdf">A survey of ECDSA threshold signing</a><br>
                     JPA, Adrian Hamelink, Omer Shlomovits<br>
@@ -85,41 +85,46 @@
                     Jack O'Connor, Samuel Neves, JPA, Zooko<br>
                     <i>Real World Crypto 2020 (lightning talk)</i>
                 </li>
+                <li class="year-divider"><h2>2019</h2></li>
                 <li>
                     <a href="https://eprint.iacr.org/2019/1492.pdf">Too much crypto</a><br>
                     JPA<br>
                     <i>Real World Crypto 2020</i>
                 </li>
+                <li class="year-divider"><h2>2018</h2></li>
                 <li>
                     <a href="https://eprint.iacr.org/2017/933.pdf">Improving stateless hash-based signatures</a><br>
                     JPA, Guillaume Endignoux<br>
                     <i>CT-RSA 2018</i><br>
                     <i>Cryptology ePrint archive, report 2017/933</i>
                 </li>
+                <li class="year-divider"><h2>2017</h2></li>
                 <li>
                     <a href="https://eprint.iacr.org/2017/909.pdf">Clarifying the subset-resilience problem</a><br>
                     JPA, Guillaume Endignoux<br>
                     <i>Cryptology ePrint archive, report 2017/909</i>
                 </li>
+                <li class="year-divider"><h2>2016</h2></li>
                 <li>
                     <a href="https://github.com/kudelskisecurity/sgxfun/tree/master/paper">SGX secure enclaves in practice: security and crypto review</a><br>
                     <i>Black Hat</i><br>
                     Also get the <a href="data/talks/sgx_bh16.pdf">slides</a>, <a href="https://github.com/kudelskisecurity/sgxfun">tools</a>, and <a href="https://github.com/kudelskisecurity/sgx-reencrypt">SGX application</a>.
                 </li>
+                <li class="year-divider"><h2>2015</h2></li>
                 <li>
                     <a href="https://pocorgtfo.hacke.rs/">Backdoors up my sleeve</a><br>
                     JPA<br>
                     <i>International Journal of Proof-of-Concept or Get The Fuck Out (PoC||GTFO) 0x08</i>, 2015
                 </li>
-<li> <a href="data/papers/AJN15.pdf">
+                <li> <a href="data/papers/AJN15.pdf">
 NORX8 and NORX16: authenticated encryption for low-end systems
 </a>
 <br> JPA, Philipp Jovanovic, Samuel Neves
 <br> 
 <i> TRUDEVICE 2015 </i>
 </li>
-
-<li> <a href="data/papers/AJN14a.pdf">
+                <li class="year-divider"><h2>2014</h2></li>
+                <li> <a href="data/papers/AJN14a.pdf">
 Analysis of NORX</a>
 <br> Philipp Jovanovic, Samuel Neves, JPA
 <br> 
@@ -128,15 +133,13 @@ in Latin America (Latincrypt 2014)</i>
 <br> 
 <i>Cryptology ePrint archive, report 2014/317</i>
 </li>
-
-<li> <a href="data/papers/AJN14.pdf">
+                <li> <a href="data/papers/AJN14.pdf">
 NORX: parallel and scalable AEAD</a>
 <br> JPA, Philipp Jovanovic, Samuel Neves
 <br> 
 <i>European Symposium on Research in Computer Security (ESORICS) 2014</i>
 </li>
-
-<li> <a href="https://malicioussha1.github.io">
+                <li> <a href="https://malicioussha1.github.io">
 Malicious hashing: Eve's variant of SHA-1</a>
 <br> Ange Albertini, JPA, Maria Eichlseder, Florian Mendel, Martin Schläffer
 <br>
@@ -146,14 +149,12 @@ Malicious hashing: Eve's variant of SHA-1</a>
 <br>
 <i>DEFCON Skytalks</i>
 </li>
-
-<li> <a href="https://norx.io">NORX</a>
+                <li> <a href="https://norx.io">NORX</a>
 <br> JPA, Philipp Jovanovic, Samuel Neves
 <br> Candidate to the CAESAR competition,
 2014
 </li>
-
-<li> <a href="https://pocorgtfo.hacke.rs/">
+                <li> <a href="https://pocorgtfo.hacke.rs/">
 A binary magic trick, Angecryption
 </a><br> 
 Ange Albertini JPA 
@@ -163,8 +164,8 @@ International Journal of Proof-of-Concept or Get The Fuck Out
 (PoC||GTFO) 0x03
 </i>, 2014
 </li>
-
-<li> <a href="https://blake2.net/">
+                <li class="year-divider"><h2>2013</h2></li>
+                <li> <a href="https://blake2.net/">
 BLAKE2: simpler, smaller, fast as MD5
 </a><br> 
 JPA, Samuel Neves, Zooko Wilcox-O'Hearn, Christian Winnerlein
@@ -173,16 +174,15 @@ JPA, Samuel Neves, Zooko Wilcox-O'Hearn, Christian Winnerlein
 <br>
 <i>Cryptology ePrint archive, report 2013/322</i>
 </li>
-
-<li> <a href="quark/">
+                <li> <a href="quark/">
 Quark: a lightweight hash (full version)
 </a><br> 
 JPA, Luca Henzen, Willi Meier, María Naya-Plasencia
 <br> 
 <i>Journal of Cryptology</i>, 26(2):313,339, 2013
 </li>
-
-<li> <a href="siphash/">
+                <li class="year-divider"><h2>2012</h2></li>
+                <li> <a href="siphash/">
 SipHash: a fast short-input PRF
 </a><br> 
 JPA, Daniel J. Bernstein
@@ -194,16 +194,14 @@ JPA, Daniel J. Bernstein
 <br>
 <i>Cryptology ePrint archive, report 2012/351</i>
 </li>
-
-<li> <a href="data/papers/AKM12.pdf">
+                <li> <a href="data/papers/AKM12.pdf">
 Heavy Quark for secure AEAD
 </a><br> 
 JPA, Simon Knellwolf, Willi Meier
 <br> 
 <i>DIAC -- Directions in Authenticated Ciphers</i>, 2012
 </li>
-
-<li><a href="data/papers/NA12a.pdf">
+                <li><a href="data/papers/NA12a.pdf">
 Implementing BLAKE with AVX, AVX2, and XOP 
 </a><br> 
 Samuel Neves, JPA
@@ -212,148 +210,126 @@ Samuel Neves, JPA
 <br>
 Extended version of the <i>Third SHA-3 Conference</i> paper
 </li>
-
-<li><a href="data/papers/NA12.pdf">BLAKE and 256-bit advanced vector
+                <li><a href="data/papers/NA12.pdf">BLAKE and 256-bit advanced vector
 extensions</a> <br>Samuel Neves, JPA
 <br><i>Third SHA-3 Conference</i>, 2012
 </li>
-
-<li><a href="data/papers/ANS11.pdf">Practical attack on 8 rounds of the lightweight block
+                <li class="year-divider"><h2>2011</h2></li>
+                <li><a href="data/papers/ANS11.pdf">Practical attack on 8 rounds of the lightweight block
 cipher KLEIN</a> <br>JPA, María Naya-Plasencia, Markku-Juhani
 O. Saarinen
 <br>
 <i>12th International Conference on Cryptology in India (INDOCRYPT
 2011)</i>
 </li>
-
-<li><a href="data/papers/AMP11a.pdf">A note on a privacy-preserving
+                <li><a href="data/papers/AMP11a.pdf">A note on a privacy-preserving
   distance bounding protocol</a> <br>JPA, Aikaterini Mitrokotsa, Pedro
   Peris-Lopez
 <br>
 <i>Thirteenth International Conference on Information
   and Communications Security (ICICS 2011)</i>
 </li>
-
-<li><a href="data/papers/CPA11.pdf">On the key schedule strength of PRESENT</a><br>Julio
+                <li><a href="data/papers/CPA11.pdf">On the key schedule strength of PRESENT</a><br>Julio
 Cesar Hernandez-Castro, Pedro Peris-Lopez, JPA<br><i>4th SETOP
 International Workshop on Autonomous and Spontaneous Security (SETOP
 2011)</i>
 </li>
-
-<li><a href="data/papers/Aum11a.pdf">Eve's SHA3 candidate: malicious
+                <li><a href="data/papers/Aum11a.pdf">Eve's SHA3 candidate: malicious
 hashing</a><br>JPA<br><i>ECRYPT2 Hash Workshop 2011</i>
 </li>
-
-<li><a href="data/papers/ALMMMPSS11.pdf">Tuple cryptanalysis of ARX
+                <li><a href="data/papers/ALMMMPSS11.pdf">Tuple cryptanalysis of ARX
 with application to BLAKE and Skein</a><br>JPA, Gaëtan Leurent, Willi
 Meier, Florian Mendel, Nicky Mouha, Raphael C.-W. Phan, Yu Sasaki,
 Petr Susil<br><i>ECRYPT2 Hash Workshop 2011</i>
 </li>
-
-<li><a href="data/papers/AMP11.pdf">Mind your nonces: cryptanalysis of a
+                <li><a href="data/papers/AMP11.pdf">Mind your nonces: cryptanalysis of a
   privacy-preserving distance bounding protocol</a> <br>JPA,
   Aikaterini Mitrokotsa, Pedro Peris-Lopez<br><i>Applied Cryptography
   and Network Security (ACNS) 2011, industrial track</i>
 </li>
-
-<li><a href="data/papers/AP11.pdf">On the cryptanalysis of the hash
+                <li><a href="data/papers/AP11.pdf">On the cryptanalysis of the hash
 function Fugue: partitioning and inside-out
 distinguishers</a> <br>JPA, Raphael C.-W. Phan<br><i>Information
 Processing Letters</i>, 111(11):512-515, 2011
 </li>
-
-<li><a href="">Exponential attacks on 6-round
+                <li><a href="">Exponential attacks on 6-round
 Luby-Rackoff and on 5-round Lai-Massey</a> <br>JPA<br><i>Cryptology
 ePrint archive, report 2011/015</i>
 </li>
-
-<li><a href="data/papers/Aum10a.pdf">Cryptanalysis of splay tree based
+                <li class="year-divider"><h2>2010</h2></li>
+                <li><a href="data/papers/Aum10a.pdf">Cryptanalysis of splay tree based
 encryption</a> <br>JPA<br><i>Cryptology ePrint archive, report
 2010/572</i>
 </li>
-
-<li> <a href="data/papers/HAMP10.pdf">VLSI characterization of the
+                <li> <a href="data/papers/HAMP10.pdf">VLSI characterization of the
 cryptographic hash function BLAKE</a>
 <br> Luca Henzen, JPA, Willi Meier, Raphael C.-W. Phan
 <br> <i>IEEE Transactions on Very Large Scale Integration Systems</i>, 2010
 </li>
-
-<li> <a href="data/papers/AP10.pdf">Distinguisher for full final round
+                <li> <a href="data/papers/AP10.pdf">Distinguisher for full final round
 of Fugue-256</a>
 <br> JPA, Raphael C.-W. Phan
 <br> <i>Second SHA-3 Conference</i>, 2010
 </li>
-
-<li> <a href="quark/">Quark: a lightweight hash</a>
+                <li> <a href="quark/">Quark: a lightweight hash</a>
 <br> JPA, Luca Henzen, Willi Meier, María Naya-Plasencia
 <br> <i>Cryptographic Hardware and Embedded Systems (CHES) 2010</i>
 <br> One of 3 papers from CHES 2010 invited to the <i>Journal of Cryptology</i>
 </li>
-
-<li> <a href="data/papers/AKKMOPS10.pdf">Distinguishers for the compression function and output transformation of Hamsi-256</a>
+                <li> <a href="data/papers/AKKMOPS10.pdf">Distinguishers for the compression function and output transformation of Hamsi-256</a>
 <br> JPA, Emilia Käsper, Lars Ramkilde Knudsen, Krystian Matusiewicz, Rune Ødegaard, Thomas Peyrin, Martin Schläffer
 <br> <i>15th Australasian Conference on Information Security and
 Privacy (ACISP 2010)</i>
 <br> <i>Cryptology ePrint archive, report 2010/091</i></li>
-
-<li> <a href="data/papers/Aum10.pdf">Practical distinguisher for the compression function of Blue Midnight Wish</a> 
+                <li> <a href="data/papers/Aum10.pdf">Practical distinguisher for the compression function of Blue Midnight Wish</a>
 <br> JPA
 <br> Comment on  the NIST Hash Competition, 2010
 </li>
-
-<li> <a href="data/papers/AGKMM10.pdf">Differential and invertibility
+                <li> <a href="data/papers/AGKMM10.pdf">Differential and invertibility
 properties of BLAKE</a>
 <br> JPA, Jian Guo, Simon Knellwolf, Krystian Matusiewicz, Willi Meier
 <br> <i>Fast Software Encryption (FSE) 2010</i>
 <br> <i>Cryptology ePrint archive, report 2010/043</i></li>
-
-<li> <a href="data/papers/NRALLMP09.pdf">Cryptanalysis of ESSENCE</a>
+                <li> <a href="data/papers/NRALLMP09.pdf">Cryptanalysis of ESSENCE</a>
 <br> María Naya-Plasencia, Andrea Röck, JPA, Yann
 Laigle-Chapuy, Gaëtan Leurent, Willi Meier, Thomas Peyrin
 <br> <i>Fast Software Encryption (FSE) 2010</i>
 <br> <i>Cryptology ePrint archive, report 2009/302</i></li>
-
-<li> <a href="data/papers/MSAPTTP09.pdf">Cryptanalysis of the ESSENCE family of hash functions</a>
+                <li class="year-divider"><h2>2009</h2></li>
+                <li> <a href="data/papers/MSAPTTP09.pdf">Cryptanalysis of the ESSENCE family of hash functions</a>
 <br> Nicky Mouha, Gautham Sekar, JPA, Thomas Peyrin, Søren
 S. Thomsen, Meltem Sönmez Turan, Bart Preneel
 <br> <i>Inscrypt 2009</i>
 </li>
-
-<li><a href="data/papers/Aum09a.pdf">Design and analysis of symmetric cryptographic algorithms
-</a>  <br>JPA<br>PhD thesis, EPFL, 2009</li> 
-
-<li> <a href="data/papers/AM09.pdf">Zero-sum distinguishers for
-    reduced Keccak-<i>f</i> and for the core functions of Luffa and Hamsi</a> 
+                <li><a href="data/papers/Aum09a.pdf">Design and analysis of symmetric cryptographic algorithms
+</a>  <br>JPA<br>PhD thesis, EPFL, 2009</li>
+                <li> <a href="data/papers/AM09.pdf">Zero-sum distinguishers for
+    reduced Keccak-<i>f</i> and for the core functions of Luffa and Hamsi</a>
 <br> JPA, Willi Meier
 <br> Comment on  the NIST Hash Competition, 2009
 <br>Awarded the coffee machine prize for the most interesting
 cryptanalysis of Keccak by the Keccak Team
 </li>
-
-<li> <a href="data/papers/ACMOPV09.pdf">Improved cryptanalysis of
+                <li> <a href="data/papers/ACMOPV09.pdf">Improved cryptanalysis of
 Skein</a> <br> JPA, Çağdaş Çalık, Willi Meier, Onur Özen, Raphael
 C.-W. Phan, Kerem Varıcı 
 <br> <i>Asiacrypt 2009</i>
 <br> <i>Cryptology ePrint archive, report 2009/438</i>
 </li>
-
-<li> <a href="data/papers/ADHMS09.pdf">Efficient FPGA implementations
+                <li> <a href="data/papers/ADHMS09.pdf">Efficient FPGA implementations
 of high-dimensional cube testers on the stream cipher Grain-128</a>
 <br> JPA, Itai Dinur, Luca Henzen, Willi Meier, Adi Shamir
 <br> <i>SHARCS 2009</i>
 <br> <i>Cryptology ePrint archive, report 2009/218</i></li>
-
-<li> <a href="data/papers/ADIP09.pdf">Cryptanalysis of Dynamic SHA(2)</a>
+                <li> <a href="data/papers/ADIP09.pdf">Cryptanalysis of Dynamic SHA(2)</a>
 <br> JPA, Orr Dunkelman, Sebastiaan Indesteege, Bart Preneel
 <br> <i>Selected Areas in Cryptography (SAC) 2009</i>
 <br> <i>Cryptology ePrint  archive, report 2009/184</i></li>
-
-<li> <a href="data/papers/AN09.pdf">Cryptanalysis of the MCSSHA hash functions</a>
+                <li> <a href="data/papers/AN09.pdf">Cryptanalysis of the MCSSHA hash functions</a>
 <br> JPA, María Naya-Plasencia
 <br> <i>WEWoRC 2009</i>
 </li>
-
-<li> <a href="data/papers/AK09.pdf">First analysis of Keccak</a>
+                <li> <a href="data/papers/AK09.pdf">First analysis of Keccak</a>
 <br> JPA, Dmitry Khovratovich
 <br> Comment on
   the NIST Hash
@@ -361,23 +337,19 @@ of high-dimensional cube testers on the stream cipher Grain-128</a>
 <br>Awarded the 25-beer prize for the best cryptanalysis
 of Keccak by the Keccak Team
 </li>
-
-<li> <a href="data/papers/AAP09.pdf">Security and privacy preservation in human-involved
+                <li> <a href="data/papers/AAP09.pdf">Security and privacy preservation in human-involved
 networks</a>
 <br> Craig Asher, JPA, Raphael C.-W. Phan
 <br> <i>iNetSec 2009</i>
 </li>
-
-
-<li> <a href="data/papers/AMM09.pdf">More on
+                <li> <a href="data/papers/AMM09.pdf">More on
     Shabal's permutation</a>
 <br> JPA, Atefeh Mashatan, Willi Meier
 <br> Comment on
   the NIST Hash
   Competition, 2009
 </li>
-
-<li> <a href="data/papers/ABMNP08.pdf">Inside the hypercube</a>
+                <li> <a href="data/papers/ABMNP08.pdf">Inside the hypercube</a>
 <br> JPA, Eric Brier, Willi Meier, María Naya-Plasencia, Thomas Peyrin
 <br> <i>14th Australasian Conference on Information Security and
 Privacy (ACISP 2009)</i>
@@ -386,97 +358,81 @@ Privacy (ACISP 2009)</i>
 <br>Awarded the &euro;100 prize for the most interesting cryptanalysis
 of CubeHash by Daniel J. Bernstein
 </li>
-
-<li> <a href="data/papers/ADMRT09.pdf">Cryptanalysis of Vortex</a>
+                <li> <a href="data/papers/ADMRT09.pdf">Cryptanalysis of Vortex</a>
 <br> JPA, Orr Dunkelman, Florian Mendel, Christian Rechberger,
 Søren S. Thomsen <br> <i>Africacrypt 2009</i>
 </li>
-
-<li> <a href="data/papers/ADMS09.pdf">Cube testers and key recovery
+                <li> <a href="data/papers/ADMS09.pdf">Cube testers and key recovery
 attacks on reduced-round MD6 and Trivium</a>
 <br> JPA, Itai Dinur, Willi Meier, Adi Shamir
 <br> <i>Fast Software Encryption (FSE) 2009</i>
 <br> Also appeared in <i>Schloss Dagstuhl seminar proceedings</i>
 </li>
-
-<li> <a href="data/papers/ANS09.pdf">Cryptanalysis of the ISDB scrambling algorithm (MULTI2)</a>
+                <li> <a href="data/papers/ANS09.pdf">Cryptanalysis of the ISDB scrambling algorithm (MULTI2)</a>
 <br> JPA, Jorge Nakahara Jr., Pouyan Sepehrdad
 <br> <i>Fast Software Encryption (FSE) 2009</i>
 </li>
-
-<li> <a href="data/papers/Aum09.pdf">On the pseudorandomness of
+                <li> <a href="data/papers/Aum09.pdf">On the pseudorandomness of
     Shabal's keyed permutation</a>
 <br> JPA
 <br> Comment on
   the NIST Hash
   Competition, 2009
 </li>
-
-
-<li> <a href="data/papers/HCAOF09.pdf">VLSI implementations of the cryptographic hash
+                <li> <a href="data/papers/HCAOF09.pdf">VLSI implementations of the cryptographic hash
     functions MD6 and ïrRUPT</a>
 <br> Luca Henzen, Flavio Carbognani, JPA, Sean O'Neil, Wolfgang Fichtner
 <br> <i>IEEE ISCAS 2009</i>
 </li>
-
-<li> <a href="data/papers/PA09.pdf">On hashing with tweakable ciphers</a>
+                <li> <a href="data/papers/PA09.pdf">On hashing with tweakable ciphers</a>
 <br> Raphael C.-W. Phan, JPA
 <br> <i>IEEE ICC 2009</i>
 </li>
-
-<li> <a href="data/papers/Aum08.pdf">Cryptanalysis of a hash function
+                <li> <a href="data/papers/Aum08.pdf">Cryptanalysis of a hash function
 based on norm form equations</a>
 <br> JPA
 <br> <i>Cryptologia</i>, 33(1):1-4, 2009</li>
-
-<li> <a href="data/papers/AD08.pdf">A note on Vortex' security</a>
+                <li class="year-divider"><h2>2008</h2></li>
+                <li> <a href="data/papers/AD08.pdf">A note on Vortex' security</a>
 <br> JPA, Orr Dunkelman
 <br> Comment on
   the NIST Hash
   Competition, 2008
 </li>
-
-<li> <a href="data/papers/AN08.pdf">Second preimages on MCSSHA-3</a>
+                <li> <a href="data/papers/AN08.pdf">Second preimages on MCSSHA-3</a>
 <br> JPA, María Naya-Plasencia
 <br> Comment on
   the NIST Hash
   Competition, 2008
 </li>
-
-<li> <a href="blake/">SHA-3 proposal BLAKE</a>
+                <li> <a href="blake/">SHA-3 proposal BLAKE</a>
 <br> JPA, Luca Henzen, Willi Meier, Raphael C.-W. Phan
 <br> Candidate to the NIST Hash Competition,
 2008
 </li>
-
-<li> <a href="data/papers/Aum08a.pdf">Faster multicollisions</a>
+                <li> <a href="data/papers/Aum08a.pdf">Faster multicollisions</a>
 <br> JPA
 <br> <i>9th International Conference on Cryptology in India (INDOCRYPT
 2008)</i>
 <br> Previously accepted to <i>SECRYPT 2008</i>, but withdrawn because unable to
 attend the conference
 </li>
-
-<li> <a href="data/papers/AMM08.pdf">Preimage attacks on 3-pass HAVAL and step-reduced MD5</a>
+                <li> <a href="data/papers/AMM08.pdf">Preimage attacks on 3-pass HAVAL and step-reduced MD5</a>
 <br> JPA, Willi Meier, Florian Mendel
 <br> <i>Selected Areas in Cryptography (SAC) 2008</i>
 <br> <i>Cryptology ePrint archive, report 2008/183</i></li>
-
-<li> <a href="data/papers/AP08.pdf">How (not) to efficiently dither
+                <li> <a href="data/papers/AP08.pdf">How (not) to efficiently dither
 blockcipher-based hash functions?</a>
 <br> JPA, Raphael C.-W. Phan
 <br> <i>Africacrypt 2008</i></li>
-
-<li> <a href="data/papers/PA08.pdf">Next generation networks:
+                <li> <a href="data/papers/PA08.pdf">Next generation networks:
 human-aided and privacy-driven</a>
 <br> Raphael C.-W. Phan, JPA
 <br> <i>ITU-T "Innovations in NGN" Kaleidoscope Conference</i>, 2008</li>
-
-<li><a href="data/papers/AMP08.pdf">The hash function family LAKE</a> 
+                <li><a href="data/papers/AMP08.pdf">The hash function family LAKE</a>
 <br> JPA, Willi Meier, Raphael C.-W. Phan
 <br> <i>Fast Software Encryption (FSE) 2008</i></li>
-
-<li><a href="data/papers/AFKMR08.pdf">New features of Latin dances:
+                <li><a href="data/papers/AFKMR08.pdf">New features of Latin dances:
 analysis of Salsa, Chacha, and Rumba</a>
 <br> JPA, Simon Fischer, Shahram Khazaei, Willi Meier, Christian Rechberger.
 <br> <i>Fast Software Encryption (FSE) 2008</i>
@@ -484,40 +440,37 @@ analysis of Salsa, Chacha, and Rumba</a>
 <br>Awarded the $1000 prize for the most interesting cryptanalysis of
 Rumba20 by <a href="http://cr.yp.to/djb.html">Daniel J. Bernstein</a>
 </li>
-
-<li><a href="data/papers/AM07.pdf">Analysis of multivariate hash
+                <li class="year-divider"><h2>2007</h2></li>
+                <li><a href="data/papers/AM07.pdf">Analysis of multivariate hash
 functions</a> <br>JPA, Willi Meier<br> <i>10th International
 Conference on Information Security and Cryptology (ICISC 2007)</i></li>
-
-<li><a href="data/papers/AFMV07.pdf">TCHo: a hardware-oriented trapdoor
+                <li><a href="data/papers/AFMV07.pdf">TCHo: a hardware-oriented trapdoor
 cipher</a>  <br>JPA, Matthieu Finiasz, Willi Meier, Serge
 Vaudenay. <br> <i>12th Australasian Conference on Information Security and
 Privacy (ACISP 2007)</i></li>
-
-<li><a href="data/papers/DATS07.pdf">Adaptive learning search, a new
-tool to help comprehending metaheuristics</a> 
+                <li><a href="data/papers/DATS07.pdf">Adaptive learning search, a new
+tool to help comprehending metaheuristics</a>
 <br> Johann Dréo, JPA, Patrick Siarry, Walid
 Tfaili. <br><i>International Journal on Artificial Intelligence
 Tools</i>, 16(3):483-505, 2007</li>
-
-<li><a href="data/papers/Aum07.pdf">On a
+                <li><a href="data/papers/Aum07.pdf">On a
 bias of Rabbit</a> <br>JPA<br><i>The
 State of the Art of Stream Ciphers (SASC 2007)</i><br>Awarded the $1000 prize for
 the best analysis of Rabbit by Cryptico</li>
-
-<li><a href="data/papers/Aum06b.pdf">On the pseudo-random generator
+                <li class="year-divider"><h2>2006</h2></li>
+                <li><a href="data/papers/Aum06b.pdf">On the pseudo-random generator
 ISAAC</a> <br>JPA<br><i>Cryptology ePrint archive, report 2006/438</i>
 </li>
-
-<li><a href="data/papers/Aum06a.pdf">A novel asymmetric scheme with
+                <li><a href="data/papers/Aum06a.pdf">A novel asymmetric scheme with
 stream cipher construction</a>  <br>JPA<br>Master's thesis, EPFL,
-Université Paris VII, 2006</li> 
-
-<li><a href="data/papers/Aum05.pdf">Conception d'un module de test de
+Université Paris VII, 2006</li>
+                <li class="year-divider"><h2>2005</h2></li>
+                <li><a href="data/papers/Aum05.pdf">Conception d'un module de test de
 métaheuristiques</a> <br>JPA<br>Undergraduate thesis, Université Paris
-XII, Université Cergy-Pontoise, 2005</li> 
+XII, Université Cergy-Pontoise, 2005</li>
             </ul>
         </section>
-    </div>
+<footer class="site-footer"><div><a href="mailto:jpa@pm.me">Email</a><a href="https://signal.me/#eu/mwXFEjTaHiFtaPYaM8KSCFjdH4IHij_OgYAVH43SfkY02mQtEZRDtYsTKStRF9pp">Signal: jpa.01</a></div></footer>
+</div>
 </body>
 </html>
